@@ -139,7 +139,7 @@ qa_chain = RetrievalQA.from_chain_type(
     return_source_documents=True
 )
 
-pergunta_user = 'Um jogador pode usar a mao para marcar um gol?'
+pergunta_user = 'Qual e a posologia recomendada do paracetamol para adultos?'
 
 resposta = qa_chain.invoke(
     {"query": pergunta_user}
